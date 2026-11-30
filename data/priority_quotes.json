@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T10:35:42.556855+08:00",
+  "collected_at": "2026-11-30T10:56:03.514981+08:00",
   "market_data_timestamp": null,
   "source": "Eastmoney unofficial stock/get",
   "note": "Collection time is not exchange quote time; may be delayed.",
@@ -9,6 +9,28 @@
   "data_quality": "unverified_exchange_timestamp",
   "missing": [],
   "quotes": {
+    "000837": {
+      "code": "000837",
+      "name": "秦川机床",
+      "price": 10.1,
+      "change_pct": 9.31,
+      "high": 10.16,
+      "low": 9.3,
+      "open": 9.37,
+      "previous_close": 9.24,
+      "turnover_cny": 442611620.9
+    },
+    "001270": {
+      "code": "001270",
+      "name": "铖昌科技",
+      "price": 76.09,
+      "change_pct": 3.5,
+      "high": 77.15,
+      "low": 73.54,
+      "open": 73.55,
+      "previous_close": 73.52,
+      "turnover_cny": 455850690.14
+    },
     "000807": {
       "code": "000807",
       "name": "云铝股份",
@@ -18,854 +40,832 @@
       "low": 20.69,
       "open": 21.05,
       "previous_close": 21.36,
-      "turnover_cny": 432151858.24
-    },
-    "000837": {
-      "code": "000837",
-      "name": "秦川机床",
-      "price": 9.85,
-      "change_pct": 6.6,
-      "high": 10.16,
-      "low": 9.3,
-      "open": 9.37,
-      "previous_close": 9.24,
-      "turnover_cny": 399928766.9
-    },
-    "001270": {
-      "code": "001270",
-      "name": "铖昌科技",
-      "price": 75.21,
-      "change_pct": 2.3,
-      "high": 77.15,
-      "low": 73.54,
-      "open": 73.55,
-      "previous_close": 73.52,
-      "turnover_cny": 428408280.34
-    },
-    "002149": {
-      "code": "002149",
-      "name": "西部材料",
-      "price": 30.36,
-      "change_pct": 3.65,
-      "high": 31.05,
-      "low": 28.94,
-      "open": 28.94,
-      "previous_close": 29.29,
-      "turnover_cny": 1178463385.17
-    },
-    "002050": {
-      "code": "002050",
-      "name": "三花智控",
-      "price": 34.68,
-      "change_pct": 3.58,
-      "high": 34.95,
-      "low": 33.21,
-      "open": 33.5,
-      "previous_close": 33.48,
-      "turnover_cny": 1564105221.47
-    },
-    "002371": {
-      "code": "002371",
-      "name": "北方华创",
-      "price": 557.3,
-      "change_pct": 5.67,
-      "high": 574.0,
-      "low": 551.0,
-      "open": 559.97,
-      "previous_close": 527.38,
-      "turnover_cny": 6081009964.23
-    },
-    "002422": {
-      "code": "002422",
-      "name": "科伦药业",
-      "price": 44.01,
-      "change_pct": -2.31,
-      "high": 45.5,
-      "low": 43.25,
-      "open": 44.6,
-      "previous_close": 45.05,
-      "turnover_cny": 318386268.25
-    },
-    "002466": {
-      "code": "002466",
-      "name": "天齐锂业",
-      "price": 32.37,
-      "change_pct": -0.8,
-      "high": 32.97,
-      "low": 32.24,
-      "open": 32.94,
-      "previous_close": 32.63,
-      "turnover_cny": 486560747.1
+      "turnover_cny": 485790042.24
     },
     "002460": {
       "code": "002460",
       "name": "赣锋锂业",
-      "price": 33.25,
-      "change_pct": -1.01,
+      "price": 33.61,
+      "change_pct": 0.06,
       "high": 33.88,
       "low": 33.0,
       "open": 33.61,
       "previous_close": 33.59,
-      "turnover_cny": 565784006.95
+      "turnover_cny": 629819831.35
+    },
+    "002371": {
+      "code": "002371",
+      "name": "北方华创",
+      "price": 565.92,
+      "change_pct": 7.31,
+      "high": 574.0,
+      "low": 551.0,
+      "open": 559.97,
+      "previous_close": 527.38,
+      "turnover_cny": 6448980038.73
+    },
+    "002466": {
+      "code": "002466",
+      "name": "天齐锂业",
+      "price": 32.69,
+      "change_pct": 0.18,
+      "high": 32.97,
+      "low": 32.24,
+      "open": 32.94,
+      "previous_close": 32.63,
+      "turnover_cny": 532294772.1
     },
     "002472": {
       "code": "002472",
       "name": "双环传动",
-      "price": 39.66,
-      "change_pct": 3.52,
-      "high": 39.8,
+      "price": 41.05,
+      "change_pct": 7.15,
+      "high": 41.3,
       "low": 37.61,
       "open": 37.93,
       "previous_close": 38.31,
-      "turnover_cny": 934951113.0
+      "turnover_cny": 1192829894.78
     },
-    "002979": {
-      "code": "002979",
-      "name": "雷赛智能",
-      "price": 49.2,
-      "change_pct": 5.74,
-      "high": 49.55,
-      "low": 47.0,
-      "open": 47.36,
-      "previous_close": 46.53,
-      "turnover_cny": 429219090.0
+    "002149": {
+      "code": "002149",
+      "name": "西部材料",
+      "price": 30.88,
+      "change_pct": 5.43,
+      "high": 31.05,
+      "low": 28.94,
+      "open": 28.94,
+      "previous_close": 29.29,
+      "turnover_cny": 1263692586.17
     },
-    "002709": {
-      "code": "002709",
-      "name": "天赐材料",
-      "price": 23.86,
-      "change_pct": -0.5,
-      "high": 24.38,
-      "low": 23.73,
-      "open": 24.1,
-      "previous_close": 23.98,
-      "turnover_cny": 571143040.61
+    "002050": {
+      "code": "002050",
+      "name": "三花智控",
+      "price": 35.72,
+      "change_pct": 6.69,
+      "high": 35.81,
+      "low": 33.21,
+      "open": 33.5,
+      "previous_close": 33.48,
+      "turnover_cny": 2156429080.04
     },
     "002812": {
       "code": "002812",
       "name": "恩捷股份",
-      "price": 40.15,
-      "change_pct": -2.64,
+      "price": 40.69,
+      "change_pct": -1.33,
       "high": 41.23,
       "low": 40.09,
       "open": 41.19,
       "previous_close": 41.24,
-      "turnover_cny": 411856831.58
+      "turnover_cny": 458370421.02
     },
-    "002747": {
-      "code": "002747",
-      "name": "埃斯顿",
-      "price": 28.97,
-      "change_pct": 4.96,
-      "high": 29.58,
-      "low": 27.3,
-      "open": 27.46,
-      "previous_close": 27.6,
-      "turnover_cny": 1221641145.68
+    "002422": {
+      "code": "002422",
+      "name": "科伦药业",
+      "price": 44.75,
+      "change_pct": -0.67,
+      "high": 45.5,
+      "low": 43.25,
+      "open": 44.6,
+      "previous_close": 45.05,
+      "turnover_cny": 363708043.25
     },
-    "300009": {
-      "code": "300009",
-      "name": "安科生物",
-      "price": 7.35,
-      "change_pct": -0.81,
-      "high": 7.44,
-      "low": 7.33,
-      "open": 7.42,
-      "previous_close": 7.41,
-      "turnover_cny": 50283833.06
-    },
-    "300059": {
-      "code": "300059",
-      "name": "东方财富",
-      "price": 18.75,
-      "change_pct": -1.99,
-      "high": 18.99,
-      "low": 18.7,
-      "open": 18.81,
-      "previous_close": 19.13,
-      "turnover_cny": 3125468936.0
-    },
-    "300037": {
-      "code": "300037",
-      "name": "新宙邦",
-      "price": 48.08,
-      "change_pct": -2.32,
-      "high": 50.4,
-      "low": 48.06,
-      "open": 49.22,
-      "previous_close": 49.22,
-      "turnover_cny": 373927815.61
+    "002979": {
+      "code": "002979",
+      "name": "雷赛智能",
+      "price": 50.32,
+      "change_pct": 8.15,
+      "high": 50.46,
+      "low": 47.0,
+      "open": 47.36,
+      "previous_close": 46.53,
+      "turnover_cny": 527535601.25
     },
     "300014": {
       "code": "300014",
       "name": "亿纬锂能",
-      "price": 43.98,
-      "change_pct": -3.72,
+      "price": 44.24,
+      "change_pct": -3.15,
       "high": 45.38,
-      "low": 43.88,
+      "low": 43.86,
       "open": 45.3,
       "previous_close": 45.68,
-      "turnover_cny": 1106320540.54
+      "turnover_cny": 1259230563.34
     },
     "300033": {
       "code": "300033",
       "name": "同花顺",
-      "price": 204.17,
-      "change_pct": -3.19,
+      "price": 205.0,
+      "change_pct": -2.8,
       "high": 207.54,
       "low": 203.71,
       "open": 205.0,
       "previous_close": 210.9,
-      "turnover_cny": 1686591119.62
+      "turnover_cny": 1849719108.59
+    },
+    "002747": {
+      "code": "002747",
+      "name": "埃斯顿",
+      "price": 30.27,
+      "change_pct": 9.67,
+      "high": 30.29,
+      "low": 27.3,
+      "open": 27.46,
+      "previous_close": 27.6,
+      "turnover_cny": 1465544479.37
+    },
+    "300009": {
+      "code": "300009",
+      "name": "安科生物",
+      "price": 7.39,
+      "change_pct": -0.27,
+      "high": 7.44,
+      "low": 7.33,
+      "open": 7.42,
+      "previous_close": 7.41,
+      "turnover_cny": 55478694.06
+    },
+    "002709": {
+      "code": "002709",
+      "name": "天赐材料",
+      "price": 24.14,
+      "change_pct": 0.67,
+      "high": 24.38,
+      "low": 23.73,
+      "open": 24.1,
+      "previous_close": 23.98,
+      "turnover_cny": 638049552.61
+    },
+    "300037": {
+      "code": "300037",
+      "name": "新宙邦",
+      "price": 48.83,
+      "change_pct": -0.79,
+      "high": 50.4,
+      "low": 48.05,
+      "open": 49.22,
+      "previous_close": 49.22,
+      "turnover_cny": 427451640.61
+    },
+    "300059": {
+      "code": "300059",
+      "name": "东方财富",
+      "price": 18.81,
+      "change_pct": -1.67,
+      "high": 18.99,
+      "low": 18.7,
+      "open": 18.81,
+      "previous_close": 19.13,
+      "turnover_cny": 3408351591.99
     },
     "300124": {
       "code": "300124",
       "name": "汇川技术",
-      "price": 55.27,
-      "change_pct": 0.13,
-      "high": 55.49,
+      "price": 55.97,
+      "change_pct": 1.39,
+      "high": 56.0,
       "low": 54.01,
       "open": 54.8,
       "previous_close": 55.2,
-      "turnover_cny": 951292712.98
-    },
-    "300182": {
-      "code": "300182",
-      "name": "捷成股份",
-      "price": 5.08,
-      "change_pct": 0.0,
-      "high": 5.13,
-      "low": 4.98,
-      "open": 5.02,
-      "previous_close": 5.08,
-      "turnover_cny": 459735998.62
+      "turnover_cny": 1253125647.7
     },
     "300133": {
       "code": "300133",
       "name": "华策影视",
-      "price": 8.09,
-      "change_pct": 1.25,
-      "high": 8.17,
+      "price": 8.36,
+      "change_pct": 4.63,
+      "high": 8.37,
       "low": 7.82,
       "open": 7.83,
       "previous_close": 7.99,
-      "turnover_cny": 589383112.22
+      "turnover_cny": 755420635.71
     },
     "300142": {
       "code": "300142",
       "name": "沃森生物",
-      "price": 9.76,
-      "change_pct": -0.31,
+      "price": 9.84,
+      "change_pct": 0.51,
       "high": 9.89,
       "low": 9.67,
       "open": 9.79,
       "previous_close": 9.79,
-      "turnover_cny": 207850225.07
+      "turnover_cny": 224381910.08
+    },
+    "300182": {
+      "code": "300182",
+      "name": "捷成股份",
+      "price": 5.19,
+      "change_pct": 2.17,
+      "high": 5.2,
+      "low": 4.98,
+      "open": 5.02,
+      "previous_close": 5.08,
+      "turnover_cny": 580241660.66
     },
     "300223": {
       "code": "300223",
       "name": "君正股份",
-      "price": 94.55,
-      "change_pct": 0.3,
-      "high": 97.5,
+      "price": 97.51,
+      "change_pct": 3.44,
+      "high": 97.76,
       "low": 93.13,
       "open": 95.0,
       "previous_close": 94.27,
-      "turnover_cny": 2442124896.19
+      "turnover_cny": 2708735003.28
     },
     "300253": {
       "code": "300253",
       "name": "卫宁健康",
-      "price": 6.34,
-      "change_pct": -1.4,
+      "price": 6.38,
+      "change_pct": -0.78,
       "high": 6.47,
-      "low": 6.33,
+      "low": 6.31,
       "open": 6.38,
       "previous_close": 6.43,
-      "turnover_cny": 135764580.25
-    },
-    "300364": {
-      "code": "300364",
-      "name": "中文在线",
-      "price": 24.66,
-      "change_pct": 0.24,
-      "high": 24.98,
-      "low": 23.65,
-      "open": 23.95,
-      "previous_close": 24.6,
-      "turnover_cny": 1235879135.26
-    },
-    "300693": {
-      "code": "300693",
-      "name": "盛弘股份",
-      "price": 32.11,
-      "change_pct": 0.34,
-      "high": 32.93,
-      "low": 31.83,
-      "open": 32.28,
-      "previous_close": 32.0,
-      "turnover_cny": 228326322.14
-    },
-    "300750": {
-      "code": "300750",
-      "name": "宁德时代",
-      "price": 209.36,
-      "change_pct": -3.02,
-      "high": 214.53,
-      "low": 209.1,
-      "open": 214.29,
-      "previous_close": 215.89,
-      "turnover_cny": 6186443610.04
-    },
-    "300413": {
-      "code": "300413",
-      "name": "芒果超媒",
-      "price": 29.98,
-      "change_pct": -1.38,
-      "high": 30.31,
-      "low": 28.58,
-      "open": 29.1,
-      "previous_close": 30.4,
-      "turnover_cny": 1791130991.66
+      "turnover_cny": 158440209.93
     },
     "300274": {
       "code": "300274",
       "name": "阳光电源",
-      "price": 74.2,
-      "change_pct": -3.96,
+      "price": 74.72,
+      "change_pct": -3.29,
       "high": 77.45,
       "low": 73.92,
       "open": 76.87,
       "previous_close": 77.26,
-      "turnover_cny": 2820883041.25
+      "turnover_cny": 3173328241.28
+    },
+    "300364": {
+      "code": "300364",
+      "name": "中文在线",
+      "price": 25.31,
+      "change_pct": 2.89,
+      "high": 25.45,
+      "low": 23.65,
+      "open": 23.95,
+      "previous_close": 24.6,
+      "turnover_cny": 1508676985.93
+    },
+    "300413": {
+      "code": "300413",
+      "name": "芒果超媒",
+      "price": 31.63,
+      "change_pct": 4.05,
+      "high": 31.63,
+      "low": 28.58,
+      "open": 29.1,
+      "previous_close": 30.4,
+      "turnover_cny": 2403847282.18
+    },
+    "300750": {
+      "code": "300750",
+      "name": "宁德时代",
+      "price": 211.39,
+      "change_pct": -2.08,
+      "high": 214.53,
+      "low": 209.1,
+      "open": 214.29,
+      "previous_close": 215.89,
+      "turnover_cny": 6841792241.96
+    },
+    "300693": {
+      "code": "300693",
+      "name": "盛弘股份",
+      "price": 32.39,
+      "change_pct": 1.22,
+      "high": 32.93,
+      "low": 31.83,
+      "open": 32.28,
+      "previous_close": 32.0,
+      "turnover_cny": 245731632.14
     },
     "300759": {
       "code": "300759",
       "name": "康龙化成",
-      "price": 43.93,
-      "change_pct": -3.24,
+      "price": 44.2,
+      "change_pct": -2.64,
       "high": 45.95,
-      "low": 43.89,
+      "low": 43.83,
       "open": 44.5,
       "previous_close": 45.4,
-      "turnover_cny": 867011551.05
-    },
-    "301171": {
-      "code": "301171",
-      "name": "易点天下",
-      "price": 29.17,
-      "change_pct": -0.27,
-      "high": 29.7,
-      "low": 28.42,
-      "open": 28.98,
-      "previous_close": 29.25,
-      "turnover_cny": 812903913.5
+      "turnover_cny": 980922629.05
     },
     "300762": {
       "code": "300762",
       "name": "上海瀚讯",
-      "price": 19.85,
-      "change_pct": 5.42,
+      "price": 20.09,
+      "change_pct": 6.69,
       "high": 20.35,
       "low": 18.95,
       "open": 18.98,
       "previous_close": 18.83,
-      "turnover_cny": 381595073.54
+      "turnover_cny": 411008923.54
     },
     "300803": {
       "code": "300803",
       "name": "指南针",
-      "price": 45.28,
-      "change_pct": -2.52,
+      "price": 45.83,
+      "change_pct": -1.33,
       "high": 46.31,
       "low": 44.55,
       "open": 45.9,
       "previous_close": 46.45,
-      "turnover_cny": 982534698.09
+      "turnover_cny": 1045200944.64
+    },
+    "301171": {
+      "code": "301171",
+      "name": "易点天下",
+      "price": 30.3,
+      "change_pct": 3.59,
+      "high": 30.35,
+      "low": 28.42,
+      "open": 28.98,
+      "previous_close": 29.25,
+      "turnover_cny": 1056261374.86
     },
     "301262": {
       "code": "301262",
       "name": "海看股份",
-      "price": 21.49,
-      "change_pct": -0.32,
-      "high": 21.67,
+      "price": 22.08,
+      "change_pct": 2.41,
+      "high": 22.13,
       "low": 21.06,
       "open": 21.06,
       "previous_close": 21.56,
-      "turnover_cny": 189843038.25
-    },
-    "600111": {
-      "code": "600111",
-      "name": "北方稀土",
-      "price": 32.02,
-      "change_pct": -1.05,
-      "high": 32.5,
-      "low": 31.8,
-      "open": 32.4,
-      "previous_close": 32.36,
-      "turnover_cny": 704842161.0
+      "turnover_cny": 241884621.65
     },
     "301583": {
       "code": "301583",
       "name": "托伦斯",
-      "price": 121.9,
-      "change_pct": -0.75,
+      "price": 123.18,
+      "change_pct": 0.29,
       "high": 125.3,
       "low": 118.0,
       "open": 119.17,
       "previous_close": 122.82,
-      "turnover_cny": 745864683.71
+      "turnover_cny": 812417483.53
+    },
+    "600111": {
+      "code": "600111",
+      "name": "北方稀土",
+      "price": 32.14,
+      "change_pct": -0.68,
+      "high": 32.5,
+      "low": 31.8,
+      "open": 32.4,
+      "previous_close": 32.36,
+      "turnover_cny": 775920387.0
     },
     "600196": {
       "code": "600196",
       "name": "复星医药",
-      "price": 21.16,
-      "change_pct": -1.12,
+      "price": 21.18,
+      "change_pct": -1.03,
       "high": 21.33,
       "low": 21.1,
       "open": 21.33,
       "previous_close": 21.4,
-      "turnover_cny": 187021070.0
+      "turnover_cny": 205165846.0
     },
     "600276": {
       "code": "600276",
       "name": "恒瑞医药",
-      "price": 48.58,
-      "change_pct": -0.59,
+      "price": 48.63,
+      "change_pct": -0.49,
       "high": 48.78,
       "low": 48.08,
       "open": 48.56,
       "previous_close": 48.87,
-      "turnover_cny": 980418294.0
+      "turnover_cny": 1097262771.0
     },
     "600499": {
       "code": "600499",
       "name": "科达制造",
-      "price": 12.79,
-      "change_pct": -1.46,
-      "high": 12.87,
+      "price": 12.93,
+      "change_pct": -0.39,
+      "high": 12.97,
       "low": 12.54,
       "open": 12.87,
       "previous_close": 12.98,
-      "turnover_cny": 230997240.0
-    },
-    "600570": {
-      "code": "600570",
-      "name": "恒生电子",
-      "price": 19.65,
-      "change_pct": -2.0,
-      "high": 20.09,
-      "low": 19.61,
-      "open": 19.9,
-      "previous_close": 20.05,
-      "turnover_cny": 305586528.0
+      "turnover_cny": 273316301.0
     },
     "600547": {
       "code": "600547",
       "name": "山东黄金",
-      "price": 23.79,
-      "change_pct": -2.38,
+      "price": 23.96,
+      "change_pct": -1.68,
       "high": 24.35,
       "low": 23.66,
       "open": 24.35,
       "previous_close": 24.37,
-      "turnover_cny": 834704899.0
+      "turnover_cny": 893729035.0
+    },
+    "600570": {
+      "code": "600570",
+      "name": "恒生电子",
+      "price": 19.81,
+      "change_pct": -1.2,
+      "high": 20.09,
+      "low": 19.61,
+      "open": 19.9,
+      "previous_close": 20.05,
+      "turnover_cny": 340980586.0
     },
     "601519": {
       "code": "601519",
       "name": "大智慧",
-      "price": 7.3,
-      "change_pct": -3.44,
+      "price": 7.34,
+      "change_pct": -2.91,
       "high": 7.45,
       "low": 7.21,
       "open": 7.21,
       "previous_close": 7.56,
-      "turnover_cny": 354737735.0
-    },
-    "601689": {
-      "code": "601689",
-      "name": "拓普集团",
-      "price": 52.61,
-      "change_pct": 5.01,
-      "high": 52.99,
-      "low": 50.1,
-      "open": 50.11,
-      "previous_close": 50.1,
-      "turnover_cny": 1285882884.0
+      "turnover_cny": 385930484.0
     },
     "601600": {
       "code": "601600",
       "name": "中国铝业",
-      "price": 7.7,
-      "change_pct": -1.28,
+      "price": 7.73,
+      "change_pct": -0.9,
       "high": 7.78,
       "low": 7.66,
       "open": 7.78,
       "previous_close": 7.8,
-      "turnover_cny": 587977078.0
+      "turnover_cny": 656719743.0
+    },
+    "601689": {
+      "code": "601689",
+      "name": "拓普集团",
+      "price": 54.08,
+      "change_pct": 7.94,
+      "high": 54.18,
+      "low": 50.1,
+      "open": 50.11,
+      "previous_close": 50.1,
+      "turnover_cny": 1605224812.0
     },
     "601899": {
       "code": "601899",
       "name": "紫金矿业",
-      "price": 24.32,
-      "change_pct": -2.13,
+      "price": 24.39,
+      "change_pct": -1.85,
       "high": 24.9,
       "low": 24.2,
       "open": 24.85,
       "previous_close": 24.85,
-      "turnover_cny": 2579148566.0
+      "turnover_cny": 2824722418.0
     },
     "601698": {
       "code": "601698",
       "name": "中国卫通",
-      "price": 20.24,
-      "change_pct": 0.7,
+      "price": 20.42,
+      "change_pct": 1.59,
       "high": 20.52,
       "low": 20.01,
       "open": 20.1,
       "previous_close": 20.1,
-      "turnover_cny": 268728438.0
+      "turnover_cny": 288253485.0
     },
     "603127": {
       "code": "603127",
       "name": "昭衍新药",
-      "price": 38.74,
-      "change_pct": 4.73,
+      "price": 39.21,
+      "change_pct": 6.0,
       "high": 39.8,
       "low": 37.6,
       "open": 38.2,
       "previous_close": 36.99,
-      "turnover_cny": 947554572.0
-    },
-    "603533": {
-      "code": "603533",
-      "name": "掌阅科技",
-      "price": 25.72,
-      "change_pct": 1.54,
-      "high": 25.95,
-      "low": 24.5,
-      "open": 24.5,
-      "previous_close": 25.33,
-      "turnover_cny": 833555371.0
+      "turnover_cny": 1012722402.0
     },
     "603259": {
       "code": "603259",
       "name": "药明康德",
-      "price": 152.61,
-      "change_pct": -0.9,
+      "price": 152.34,
+      "change_pct": -1.07,
       "high": 153.89,
       "low": 151.15,
       "open": 152.81,
       "previous_close": 153.99,
-      "turnover_cny": 2212122582.0
+      "turnover_cny": 2460421839.0
     },
-    "603728": {
-      "code": "603728",
-      "name": "鸣志电器",
-      "price": 53.19,
-      "change_pct": 4.05,
-      "high": 53.68,
-      "low": 50.41,
-      "open": 51.21,
-      "previous_close": 51.12,
-      "turnover_cny": 267676221.0
+    "603533": {
+      "code": "603533",
+      "name": "掌阅科技",
+      "price": 26.39,
+      "change_pct": 4.18,
+      "high": 26.48,
+      "low": 24.5,
+      "open": 24.5,
+      "previous_close": 25.33,
+      "turnover_cny": 1012194584.0
     },
     "603659": {
       "code": "603659",
       "name": "璞泰来",
-      "price": 17.57,
-      "change_pct": -1.68,
+      "price": 17.78,
+      "change_pct": -0.5,
       "high": 17.96,
       "low": 17.52,
       "open": 17.87,
       "previous_close": 17.87,
-      "turnover_cny": 206429303.0
+      "turnover_cny": 226862871.0
+    },
+    "603728": {
+      "code": "603728",
+      "name": "鸣志电器",
+      "price": 54.78,
+      "change_pct": 7.16,
+      "high": 55.0,
+      "low": 50.41,
+      "open": 51.21,
+      "previous_close": 51.12,
+      "turnover_cny": 346570667.0
     },
     "603986": {
       "code": "603986",
       "name": "兆易创新",
-      "price": 224.71,
-      "change_pct": 3.39,
+      "price": 231.44,
+      "change_pct": 6.49,
       "high": 232.0,
       "low": 222.34,
       "open": 224.0,
       "previous_close": 217.34,
-      "turnover_cny": 7879836709.0
+      "turnover_cny": 8557544865.0
     },
     "603993": {
       "code": "603993",
       "name": "洛阳钼业",
-      "price": 12.27,
-      "change_pct": -3.16,
+      "price": 12.35,
+      "change_pct": -2.53,
       "high": 12.71,
-      "low": 12.27,
+      "low": 12.24,
       "open": 12.71,
       "previous_close": 12.67,
-      "turnover_cny": 1265784713.0
+      "turnover_cny": 1479398907.0
     },
     "605117": {
       "code": "605117",
       "name": "德业股份",
-      "price": 76.6,
-      "change_pct": -1.61,
+      "price": 76.65,
+      "change_pct": -1.54,
       "high": 78.7,
-      "low": 76.21,
+      "low": 76.19,
       "open": 78.7,
       "previous_close": 77.85,
-      "turnover_cny": 439190443.0
+      "turnover_cny": 489929454.0
     },
     "688008": {
       "code": "688008",
       "name": "澜起科技",
-      "price": 145.61,
-      "change_pct": 0.77,
+      "price": 148.35,
+      "change_pct": 2.66,
       "high": 150.18,
       "low": 142.91,
       "open": 145.1,
       "previous_close": 144.5,
-      "turnover_cny": 4247081665.0
+      "turnover_cny": 4587354233.0
     },
     "688017": {
       "code": "688017",
       "name": "绿的谐波",
-      "price": 277.97,
-      "change_pct": 6.1,
-      "high": 281.44,
+      "price": 292.41,
+      "change_pct": 11.61,
+      "high": 294.44,
       "low": 256.5,
       "open": 260.0,
       "previous_close": 262.0,
-      "turnover_cny": 1756897409.0
-    },
-    "688037": {
-      "code": "688037",
-      "name": "芯源微",
-      "price": 284.85,
-      "change_pct": 3.43,
-      "high": 294.09,
-      "low": 270.5,
-      "open": 276.0,
-      "previous_close": 275.4,
-      "turnover_cny": 1713981836.0
+      "turnover_cny": 2443089398.0
     },
     "688041": {
       "code": "688041",
       "name": "海光信息",
-      "price": 189.79,
-      "change_pct": 1.84,
+      "price": 193.41,
+      "change_pct": 3.78,
       "high": 195.68,
       "low": 182.4,
       "open": 186.37,
       "previous_close": 186.37,
-      "turnover_cny": 5097152904.0
+      "turnover_cny": 5407692781.0
+    },
+    "688037": {
+      "code": "688037",
+      "name": "芯源微",
+      "price": 292.07,
+      "change_pct": 6.05,
+      "high": 294.09,
+      "low": 270.5,
+      "open": 276.0,
+      "previous_close": 275.4,
+      "turnover_cny": 1894258011.0
     },
     "688102": {
       "code": "688102",
       "name": "斯瑞新材",
-      "price": 24.22,
-      "change_pct": 3.46,
+      "price": 24.53,
+      "change_pct": 4.78,
       "high": 24.66,
       "low": 23.4,
       "open": 23.7,
       "previous_close": 23.41,
-      "turnover_cny": 222271776.0
+      "turnover_cny": 238804462.0
     },
     "688105": {
       "code": "688105",
       "name": "诺唯赞",
-      "price": 19.37,
-      "change_pct": -0.26,
+      "price": 19.52,
+      "change_pct": 0.51,
       "high": 19.76,
       "low": 19.06,
       "open": 19.59,
       "previous_close": 19.42,
-      "turnover_cny": 70131048.0
+      "turnover_cny": 75229240.0
     },
     "688165": {
       "code": "688165",
       "name": "埃夫特-U",
-      "price": 16.17,
-      "change_pct": 12.37,
-      "high": 16.47,
+      "price": 16.52,
+      "change_pct": 14.8,
+      "high": 16.66,
       "low": 14.21,
       "open": 14.39,
       "previous_close": 14.39,
-      "turnover_cny": 237327555.0
+      "turnover_cny": 287054216.0
     },
     "688185": {
       "code": "688185",
       "name": "康希诺",
-      "price": 59.49,
-      "change_pct": 0.95,
+      "price": 59.98,
+      "change_pct": 1.78,
       "high": 60.71,
       "low": 58.18,
       "open": 58.35,
       "previous_close": 58.93,
-      "turnover_cny": 133754822.0
+      "turnover_cny": 149448692.0
     },
     "688222": {
       "code": "688222",
       "name": "成都先导",
-      "price": 29.61,
-      "change_pct": -1.76,
+      "price": 30.05,
+      "change_pct": -0.3,
       "high": 30.48,
       "low": 29.1,
       "open": 30.15,
       "previous_close": 30.14,
-      "turnover_cny": 342201461.0
+      "turnover_cny": 374623468.0
     },
     "688235": {
       "code": "688235",
       "name": "百济神州",
-      "price": 289.9,
-      "change_pct": -0.45,
+      "price": 291.16,
+      "change_pct": -0.02,
       "high": 291.56,
       "low": 285.66,
       "open": 288.0,
       "previous_close": 291.21,
-      "turnover_cny": 493619293.0
+      "turnover_cny": 537112768.0
     },
     "688238": {
       "code": "688238",
       "name": "和元生物",
-      "price": 6.16,
-      "change_pct": 0.82,
+      "price": 6.21,
+      "change_pct": 1.64,
       "high": 6.23,
       "low": 6.03,
       "open": 6.14,
       "previous_close": 6.11,
-      "turnover_cny": 48548987.0
+      "turnover_cny": 53387772.0
     },
     "688256": {
       "code": "688256",
       "name": "寒武纪",
-      "price": 1085.0,
-      "change_pct": -3.04,
+      "price": 1097.0,
+      "change_pct": -1.97,
       "high": 1128.0,
       "low": 1079.0,
       "open": 1105.0,
       "previous_close": 1118.99,
-      "turnover_cny": 9183183191.0
+      "turnover_cny": 9839201846.0
     },
     "688276": {
       "code": "688276",
       "name": "百克生物",
-      "price": 14.88,
-      "change_pct": 0.88,
-      "high": 14.96,
+      "price": 14.96,
+      "change_pct": 1.42,
+      "high": 14.98,
       "low": 14.58,
       "open": 14.75,
       "previous_close": 14.75,
-      "turnover_cny": 20569261.0
+      "turnover_cny": 22536788.0
     },
     "688318": {
       "code": "688318",
       "name": "财富趋势",
-      "price": 61.16,
-      "change_pct": -1.59,
+      "price": 62.0,
+      "change_pct": -0.24,
       "high": 62.96,
       "low": 60.62,
       "open": 60.8,
       "previous_close": 62.15,
-      "turnover_cny": 255501905.0
+      "turnover_cny": 271371228.0
     },
     "688320": {
       "code": "688320",
       "name": "禾川科技",
-      "price": 32.3,
-      "change_pct": 6.22,
-      "high": 32.7,
+      "price": 33.6,
+      "change_pct": 10.49,
+      "high": 33.77,
       "low": 30.4,
       "open": 30.51,
       "previous_close": 30.41,
-      "turnover_cny": 139392507.0
-    },
-    "688521": {
-      "code": "688521",
-      "name": "芯原股份",
-      "price": 92.55,
-      "change_pct": 3.05,
-      "high": 97.77,
-      "low": 92.22,
-      "open": 94.3,
-      "previous_close": 89.81,
-      "turnover_cny": 1987440549.0
+      "turnover_cny": 187543754.0
     },
     "688333": {
       "code": "688333",
       "name": "铂力特",
-      "price": 64.29,
-      "change_pct": 0.47,
-      "high": 66.0,
+      "price": 66.09,
+      "change_pct": 3.28,
+      "high": 66.14,
       "low": 63.25,
       "open": 64.1,
       "previous_close": 63.99,
-      "turnover_cny": 356686791.0
+      "turnover_cny": 404960864.0
+    },
+    "688521": {
+      "code": "688521",
+      "name": "芯原股份",
+      "price": 94.78,
+      "change_pct": 5.53,
+      "high": 97.77,
+      "low": 92.22,
+      "open": 94.3,
+      "previous_close": 89.81,
+      "turnover_cny": 2164592917.0
     },
     "688578": {
       "code": "688578",
       "name": "艾力斯",
-      "price": 82.38,
-      "change_pct": -0.13,
+      "price": 82.56,
+      "change_pct": 0.08,
       "high": 83.09,
       "low": 81.13,
       "open": 82.49,
       "previous_close": 82.49,
-      "turnover_cny": 211710677.0
+      "turnover_cny": 234037907.0
     },
     "688766": {
       "code": "688766",
       "name": "普冉股份",
-      "price": 199.88,
-      "change_pct": 0.7,
+      "price": 204.99,
+      "change_pct": 3.27,
       "high": 207.03,
       "low": 195.33,
       "open": 202.1,
       "previous_close": 198.49,
-      "turnover_cny": 1604998083.0
+      "turnover_cny": 1723209011.0
     },
     "688777": {
       "code": "688777",
       "name": "中控技术",
-      "price": 58.25,
-      "change_pct": 1.69,
-      "high": 59.83,
+      "price": 59.98,
+      "change_pct": 4.71,
+      "high": 60.0,
       "low": 56.5,
       "open": 57.79,
       "previous_close": 57.28,
-      "turnover_cny": 707108991.0
+      "turnover_cny": 841607594.0
     },
     "688785": {
       "code": "688785",
       "name": "恒运昌",
-      "price": 223.4,
-      "change_pct": 1.56,
+      "price": 227.25,
+      "change_pct": 3.31,
       "high": 237.0,
       "low": 221.48,
       "open": 230.0,
       "previous_close": 219.96,
-      "turnover_cny": 190889746.0
+      "turnover_cny": 220220313.0
     },
     "688809": {
       "code": "688809",
       "name": "强一股份",
-      "price": 284.03,
-      "change_pct": 9.6,
+      "price": 290.18,
+      "change_pct": 11.98,
       "high": 299.0,
       "low": 271.0,
       "open": 275.0,
       "previous_close": 259.14,
-      "turnover_cny": 736903805.0
+      "turnover_cny": 776375657.0
     },
     "688813": {
       "code": "688813",
       "name": "泰金新能",
-      "price": 75.02,
-      "change_pct": -1.64,
+      "price": 76.66,
+      "change_pct": 0.51,
       "high": 78.43,
       "low": 73.92,
       "open": 76.27,
       "previous_close": 76.27,
-      "turnover_cny": 196931831.0
+      "turnover_cny": 211354700.0
     },
     "688827": {
       "code": "688827",
@@ -876,40 +876,40 @@
       "low": 92.71,
       "open": 94.0,
       "previous_close": 86.84,
-      "turnover_cny": 453615082.0
+      "turnover_cny": 456126959.0
     },
     "920207": {
       "code": "920207",
       "name": "众诚科技",
-      "price": 26.7,
-      "change_pct": 11.25,
+      "price": 27.18,
+      "change_pct": 13.25,
       "high": 27.52,
       "low": 24.09,
       "open": 24.6,
       "previous_close": 24.0,
-      "turnover_cny": 225934405.42
+      "turnover_cny": 237816139.78
     },
     "920576": {
       "code": "920576",
       "name": "天力复合",
-      "price": 34.95,
-      "change_pct": 1.69,
+      "price": 35.28,
+      "change_pct": 2.65,
       "high": 35.8,
       "low": 33.66,
       "open": 33.83,
       "previous_close": 34.37,
-      "turnover_cny": 69967771.08
+      "turnover_cny": 74684471.01
     },
     "920592": {
       "code": "920592",
       "name": "华信永道",
-      "price": 26.89,
-      "change_pct": -2.22,
+      "price": 27.46,
+      "change_pct": -0.15,
       "high": 28.1,
       "low": 26.1,
       "open": 26.1,
       "previous_close": 27.5,
-      "turnover_cny": 142249260.56
+      "turnover_cny": 155507142.55
     }
   }
 }
